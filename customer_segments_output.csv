@@ -1,0 +1,201 @@
+CustomerID,Gender,Age,Annual_Income,Spending_Score,Gender_Code,Cluster,Segment
+C096,Male,36,53.4,47.6,0,3,⚖️ Average Customer
+C016,Female,27,26.2,79.8,1,4,🛍️ Low Income – High Spender
+C031,Male,26,36.6,84.5,0,4,🛍️ Low Income – High Spender
+C159,Male,59,92.5,23.4,0,2,💰 High Income – Low Spender (Saver)
+C129,Male,47,84.1,20.9,0,2,💰 High Income – Low Spender (Saver)
+C116,Female,38,30.5,32.6,1,1,📉 Low Income – Low Spender
+C070,Female,45,97.1,70.6,1,0,💎 High Income – High Spender
+C171,Male,19,23.0,14.8,0,1,📉 Low Income – Low Spender
+C175,Male,18,35.0,26.7,0,1,📉 Low Income – Low Spender
+C046,Female,57,85.5,82.7,1,0,💎 High Income – High Spender
+C067,Female,37,81.6,74.0,1,0,💎 High Income – High Spender
+C183,Female,18,32.5,22.1,1,1,📉 Low Income – Low Spender
+C166,Female,27,20.6,33.4,1,1,📉 Low Income – Low Spender
+C079,Female,37,65.7,74.4,1,0,💎 High Income – High Spender
+C187,Female,23,20.8,14.2,1,1,📉 Low Income – Low Spender
+C178,Female,22,22.0,28.2,1,1,📉 Low Income – Low Spender
+C057,Male,37,74.5,57.1,0,0,💎 High Income – High Spender
+C153,Male,65,70.2,28.3,0,2,💰 High Income – Low Spender (Saver)
+C083,Female,47,78.8,78.8,1,0,💎 High Income – High Spender
+C069,Male,50,103.7,68.0,0,0,💎 High Income – High Spender
+C125,Male,56,71.1,25.8,0,2,💰 High Income – Low Spender (Saver)
+C017,Male,24,28.5,97.6,0,4,🛍️ Low Income – High Spender
+C149,Male,49,89.6,20.2,0,2,💰 High Income – Low Spender (Saver)
+C094,Male,44,40.5,62.3,0,4,🛍️ Low Income – High Spender
+C066,Female,42,76.5,93.5,1,0,💎 High Income – High Spender
+C061,Female,44,70.0,85.4,1,0,💎 High Income – High Spender
+C085,Female,45,86.3,63.8,1,0,💎 High Income – High Spender
+C068,Female,40,59.7,79.1,1,0,💎 High Income – High Spender
+C126,Male,57,67.0,18.0,0,2,💰 High Income – Low Spender (Saver)
+C133,Male,66,71.3,23.4,0,2,💰 High Income – Low Spender (Saver)
+C010,Female,32,38.2,72.2,1,4,🛍️ Low Income – High Spender
+C019,Female,25,20.4,78.1,1,4,🛍️ Low Income – High Spender
+C056,Male,44,64.7,60.7,0,3,⚖️ Average Customer
+C076,Female,45,67.5,91.1,1,0,💎 High Income – High Spender
+C151,Female,50,79.0,23.3,1,2,💰 High Income – Low Spender (Saver)
+C105,Female,32,69.8,41.8,1,3,⚖️ Average Customer
+C136,Female,53,65.3,15.7,1,2,💰 High Income – Low Spender (Saver)
+C138,Male,61,91.3,15.8,0,2,💰 High Income – Low Spender (Saver)
+C165,Female,20,20.4,20.8,1,1,📉 Low Income – Low Spender
+C077,Female,51,69.7,76.9,1,0,💎 High Income – High Spender
+C080,Male,56,94.9,68.9,0,0,💎 High Income – High Spender
+C198,Female,18,29.9,11.4,1,1,📉 Low Income – Low Spender
+C039,Male,23,25.9,76.2,0,4,🛍️ Low Income – High Spender
+C025,Male,27,24.8,72.7,0,4,🛍️ Low Income – High Spender
+C123,Female,48,70.2,1.0,1,2,💰 High Income – Low Spender (Saver)
+C196,Female,31,34.3,17.2,1,1,📉 Low Income – Low Spender
+C030,Female,28,9.0,84.0,1,4,🛍️ Low Income – High Spender
+C020,Female,22,36.5,74.1,1,4,🛍️ Low Income – High Spender
+C144,Female,35,52.9,15.9,1,2,💰 High Income – Low Spender (Saver)
+C087,Male,30,59.1,62.1,0,3,⚖️ Average Customer
+C115,Male,32,57.8,51.6,0,3,⚖️ Average Customer
+C174,Male,31,33.7,38.6,0,1,📉 Low Income – Low Spender
+C006,Female,28,32.6,57.4,1,4,🛍️ Low Income – High Spender
+C127,Male,44,80.7,23.7,0,2,💰 High Income – Low Spender (Saver)
+C118,Male,41,53.9,60.7,0,3,⚖️ Average Customer
+C074,Male,38,80.3,82.8,0,0,💎 High Income – High Spender
+C141,Male,33,70.1,28.7,0,2,💰 High Income – Low Spender (Saver)
+C099,Male,43,36.9,50.9,0,3,⚖️ Average Customer
+C173,Female,25,5.0,8.3,1,1,📉 Low Income – Low Spender
+C097,Male,38,41.4,51.9,0,3,⚖️ Average Customer
+C170,Female,21,25.9,29.8,1,1,📉 Low Income – Low Spender
+C098,Male,41,65.3,66.4,0,0,💎 High Income – High Spender
+C032,Male,39,30.7,64.1,0,4,🛍️ Low Income – High Spender
+C013,Male,31,27.5,70.9,0,4,🛍️ Low Income – High Spender
+C036,Male,23,28.2,100.0,0,4,🛍️ Low Income – High Spender
+C120,Female,35,57.6,52.6,1,3,⚖️ Average Customer
+C043,Female,29,32.6,62.3,1,4,🛍️ Low Income – High Spender
+C190,Male,23,30.7,23.5,0,1,📉 Low Income – Low Spender
+C091,Female,32,73.2,39.1,1,2,💰 High Income – Low Spender (Saver)
+C137,Male,70,81.5,23.9,0,2,💰 High Income – Low Spender (Saver)
+C052,Male,49,77.1,57.2,0,0,💎 High Income – High Spender
+C128,Female,44,67.5,14.0,1,2,💰 High Income – Low Spender (Saver)
+C163,Male,27,26.6,32.4,0,1,📉 Low Income – Low Spender
+C042,Female,30,37.3,75.8,1,4,🛍️ Low Income – High Spender
+C119,Female,38,54.4,57.9,1,3,⚖️ Average Customer
+C114,Male,29,57.8,48.9,0,3,⚖️ Average Customer
+C027,Female,24,42.3,74.6,1,4,🛍️ Low Income – High Spender
+C140,Male,40,88.2,40.8,0,2,💰 High Income – Low Spender (Saver)
+C101,Male,30,58.6,51.4,0,3,⚖️ Average Customer
+C112,Male,35,58.4,61.6,0,3,⚖️ Average Customer
+C003,Male,33,38.5,66.6,0,4,🛍️ Low Income – High Spender
+C078,Female,53,55.0,70.7,1,3,⚖️ Average Customer
+C047,Female,34,92.2,73.8,1,0,💎 High Income – High Spender
+C188,Female,18,28.9,30.9,1,1,📉 Low Income – Low Spender
+C192,Male,24,22.0,27.8,0,1,📉 Low Income – Low Spender
+C086,Female,32,77.8,52.4,1,0,💎 High Income – High Spender
+C162,Male,29,24.8,15.0,0,1,📉 Low Income – Low Spender
+C037,Female,31,32.9,63.1,1,4,🛍️ Low Income – High Spender
+C191,Male,18,23.1,25.1,0,1,📉 Low Income – Low Spender
+C062,Male,50,76.0,83.2,0,0,💎 High Income – High Spender
+C023,Female,30,38.0,75.7,1,4,🛍️ Low Income – High Spender
+C142,Female,52,88.6,16.7,1,2,💰 High Income – Low Spender (Saver)
+C102,Female,44,60.7,59.2,1,3,⚖️ Average Customer
+C034,Female,24,30.7,58.2,1,4,🛍️ Low Income – High Spender
+C012,Male,27,23.3,70.0,0,4,🛍️ Low Income – High Spender
+C195,Male,36,22.1,26.6,0,1,📉 Low Income – Low Spender
+C160,Female,69,63.1,15.8,1,2,💰 High Income – Low Spender (Saver)
+C007,Male,37,26.9,78.6,0,4,🛍️ Low Income – High Spender
+C028,Male,31,29.7,61.0,0,4,🛍️ Low Income – High Spender
+C121,Female,43,59.0,25.3,1,2,💰 High Income – Low Spender (Saver)
+C005,Female,28,15.9,70.3,1,4,🛍️ Low Income – High Spender
+C033,Female,29,27.6,91.8,1,4,🛍️ Low Income – High Spender
+C143,Female,42,68.6,32.0,1,2,💰 High Income – Low Spender (Saver)
+C146,Female,39,80.7,9.9,1,2,💰 High Income – Low Spender (Saver)
+C110,Male,40,58.0,47.3,0,3,⚖️ Average Customer
+C145,Female,43,55.6,1.0,1,2,💰 High Income – Low Spender (Saver)
+C011,Female,27,37.5,58.0,1,4,🛍️ Low Income – High Spender
+C063,Female,41,64.3,68.7,1,0,💎 High Income – High Spender
+C113,Male,24,54.1,57.1,0,3,⚖️ Average Customer
+C147,Male,66,83.9,1.3,0,2,💰 High Income – Low Spender (Saver)
+C167,Female,36,24.7,19.4,1,1,📉 Low Income – Low Spender
+C001,Female,32,24.2,76.2,1,4,🛍️ Low Income – High Spender
+C199,Male,40,29.7,33.2,0,1,📉 Low Income – Low Spender
+C154,Female,55,80.7,1.0,1,2,💰 High Income – Low Spender (Saver)
+C071,Male,50,91.4,76.5,0,0,💎 High Income – High Spender
+C124,Female,47,72.7,12.0,1,2,💰 High Income – Low Spender (Saver)
+C065,Male,53,93.7,70.6,0,0,💎 High Income – High Spender
+C045,Male,22,34.1,64.0,0,4,🛍️ Low Income – High Spender
+C164,Female,26,23.8,23.5,1,1,📉 Low Income – Low Spender
+C029,Male,26,42.5,88.7,0,4,🛍️ Low Income – High Spender
+C041,Female,33,26.0,56.4,1,4,🛍️ Low Income – High Spender
+C109,Male,43,52.2,46.5,0,3,⚖️ Average Customer
+C156,Female,48,74.2,27.7,1,2,💰 High Income – Low Spender (Saver)
+C157,Female,41,95.1,5.2,1,2,💰 High Income – Low Spender (Saver)
+C026,Female,30,32.9,78.6,1,4,🛍️ Low Income – High Spender
+C024,Male,22,32.9,100.0,0,4,🛍️ Low Income – High Spender
+C185,Female,22,30.8,27.5,1,1,📉 Low Income – Low Spender
+C148,Male,58,66.4,16.5,0,2,💰 High Income – Low Spender (Saver)
+C082,Male,40,71.2,72.1,0,0,💎 High Income – High Spender
+C040,Female,30,23.5,69.0,1,4,🛍️ Low Income – High Spender
+C169,Male,34,19.3,12.5,0,1,📉 Low Income – Low Spender
+C048,Female,38,75.1,86.5,1,0,💎 High Income – High Spender
+C095,Female,31,62.8,43.4,1,3,⚖️ Average Customer
+C155,Male,39,67.1,22.4,0,2,💰 High Income – Low Spender (Saver)
+C044,Female,28,25.8,80.7,1,4,🛍️ Low Income – High Spender
+C139,Female,48,55.0,22.9,1,2,💰 High Income – Low Spender (Saver)
+C004,Male,37,32.7,71.1,0,4,🛍️ Low Income – High Spender
+C106,Female,34,62.0,47.8,1,3,⚖️ Average Customer
+C054,Female,45,57.0,88.7,1,0,💎 High Income – High Spender
+C134,Female,47,91.3,15.9,1,2,💰 High Income – Low Spender (Saver)
+C181,Male,29,16.1,25.9,0,1,📉 Low Income – Low Spender
+C179,Male,18,13.7,24.7,0,1,📉 Low Income – Low Spender
+C186,Male,35,16.0,11.3,0,1,📉 Low Income – Low Spender
+C050,Female,43,86.9,88.4,1,0,💎 High Income – High Spender
+C081,Male,52,71.0,65.1,0,0,💎 High Income – High Spender
+C035,Female,34,14.1,82.0,1,4,🛍️ Low Income – High Spender
+C008,Female,33,24.6,78.1,1,4,🛍️ Low Income – High Spender
+C111,Male,38,44.0,36.2,0,3,⚖️ Average Customer
+C092,Female,40,53.9,54.3,1,3,⚖️ Average Customer
+C084,Female,47,55.7,65.4,1,3,⚖️ Average Customer
+C177,Male,24,22.3,20.6,0,1,📉 Low Income – Low Spender
+C182,Male,25,39.0,26.2,0,1,📉 Low Income – Low Spender
+C090,Male,47,67.0,37.2,0,2,💰 High Income – Low Spender (Saver)
+C009,Female,27,34.9,75.1,1,4,🛍️ Low Income – High Spender
+C014,Female,20,32.7,65.4,1,4,🛍️ Low Income – High Spender
+C060,Female,43,79.3,57.0,1,0,💎 High Income – High Spender
+C172,Male,24,37.0,39.0,0,1,📉 Low Income – Low Spender
+C132,Female,63,66.4,22.5,1,2,💰 High Income – Low Spender (Saver)
+C018,Male,31,21.1,77.1,0,4,🛍️ Low Income – High Spender
+C073,Female,46,75.2,51.0,1,3,⚖️ Average Customer
+C176,Female,34,8.4,24.2,1,1,📉 Low Income – Low Spender
+C135,Male,55,87.5,15.1,0,2,💰 High Income – Low Spender (Saver)
+C168,Female,33,20.7,13.7,1,1,📉 Low Income – Low Spender
+C184,Male,18,35.2,24.5,0,1,📉 Low Income – Low Spender
+C064,Female,51,71.0,65.3,1,0,💎 High Income – High Spender
+C055,Female,33,77.0,69.8,1,0,💎 High Income – High Spender
+C108,Male,34,54.3,57.0,0,3,⚖️ Average Customer
+C051,Male,54,77.8,62.7,0,0,💎 High Income – High Spender
+C197,Male,23,16.4,28.3,0,1,📉 Low Income – Low Spender
+C059,Male,45,53.5,50.1,0,3,⚖️ Average Customer
+C049,Female,52,91.0,56.7,1,0,💎 High Income – High Spender
+C089,Female,20,73.6,47.5,1,3,⚖️ Average Customer
+C022,Female,28,29.4,74.7,1,4,🛍️ Low Income – High Spender
+C058,Female,52,68.6,68.9,1,0,💎 High Income – High Spender
+C161,Male,25,25.1,27.6,0,1,📉 Low Income – Low Spender
+C193,Female,23,30.7,20.7,1,1,📉 Low Income – Low Spender
+C130,Female,26,79.2,18.4,1,2,💰 High Income – Low Spender (Saver)
+C038,Male,20,41.8,68.2,0,4,🛍️ Low Income – High Spender
+C158,Female,36,71.3,31.4,1,2,💰 High Income – Low Spender (Saver)
+C194,Male,29,28.6,18.8,0,1,📉 Low Income – Low Spender
+C002,Male,29,26.3,86.6,0,4,🛍️ Low Income – High Spender
+C053,Female,66,61.2,67.6,1,3,⚖️ Average Customer
+C150,Female,64,55.1,36.8,1,3,⚖️ Average Customer
+C131,Female,34,76.4,31.7,1,2,💰 High Income – Low Spender (Saver)
+C152,Male,41,61.8,17.8,0,2,💰 High Income – Low Spender (Saver)
+C104,Male,45,62.4,51.3,0,3,⚖️ Average Customer
+C100,Male,31,35.9,62.4,0,4,🛍️ Low Income – High Spender
+C117,Male,35,46.0,46.1,0,3,⚖️ Average Customer
+C088,Female,34,50.7,52.5,1,3,⚖️ Average Customer
+C075,Male,53,87.6,63.8,0,0,💎 High Income – High Spender
+C122,Female,52,88.4,34.4,1,2,💰 High Income – Low Spender (Saver)
+C200,Male,25,22.5,28.8,0,1,📉 Low Income – Low Spender
+C021,Female,37,40.8,52.0,1,3,⚖️ Average Customer
+C189,Female,23,15.2,26.4,1,1,📉 Low Income – Low Spender
+C072,Male,59,84.9,71.3,0,0,💎 High Income – High Spender
+C107,Female,30,53.7,61.9,1,3,⚖️ Average Customer
+C015,Female,21,37.8,73.1,1,4,🛍️ Low Income – High Spender
+C093,Female,39,64.8,58.5,1,3,⚖️ Average Customer
+C180,Male,18,18.8,33.8,0,1,📉 Low Income – Low Spender
+C103,Male,20,64.7,58.2,0,3,⚖️ Average Customer
